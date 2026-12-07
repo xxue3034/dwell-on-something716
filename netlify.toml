@@ -1,0 +1,6 @@
+# This repo has no build step: the frontend is a single static file in web/.
+# These settings override the dashboard's Next.js defaults (npm run build / .next),
+# which fail because there is no package.json.
+[build]
+  command = ""
+  publish = "web"
